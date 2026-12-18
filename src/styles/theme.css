@@ -1,0 +1,118 @@
+:root {
+  --color-primary: #175d50;
+  --color-primary-dark: #11473d;
+  --color-secondary: #e8d8bf;
+  --color-accent: #e57d5e;
+  --color-accent-dark: #cf6749;
+  --color-gold: #f0c66c;
+  --color-bg-main: #fcfaf6;
+  --color-bg-cream: #f2ebe0;
+  --color-bg-sage: #e3eee6;
+  --color-bg-dark: #20352f;
+  --color-text-primary: #253630;
+  --color-text-secondary: #737b73;
+  --color-border: #dddcd1;
+
+  --legendary-one-gradient: linear-gradient(
+    90deg,
+    #0066e6 0%,
+    #22c8f4 28%,
+    #65d6b1 55%,
+    #91d66a 78%,
+    #c9ee48 100%
+  );
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-main);
+}
+
+body {
+  overflow-x: hidden;
+  background-color: var(--color-bg-main);
+  color: var(--color-text-primary);
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: 'Sora', system-ui, sans-serif;
+}
+
+.font-editorial {
+  font-family: 'Lora', Georgia, serif;
+}
+
+.section-spacing {
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+
+@media (min-width: 768px) {
+  .section-spacing {
+    padding-top: 88px;
+    padding-bottom: 88px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .section-spacing {
+    padding-top: 104px;
+    padding-bottom: 104px;
+  }
+}
+
+.container-leo {
+  width: 100%;
+  max-width: 1360px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .container-leo {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+/* Focus visibility for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid #e57d5e;
+  outline-offset: 3px;
+}
+
+/* Legendary One fixed developer attribution styling */
+.legendary-one-link {
+  color: #65d6b1;
+  background-image: var(--legendary-one-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: opacity 0.25s ease, filter 0.25s ease;
+}
+
+.legendary-one-link:hover {
+  opacity: 0.9;
+  filter: brightness(1.08);
+}
+
+.legendary-one-link:focus-visible {
+  outline: 2px solid #65d6b1;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+@supports not ((-webkit-background-clip: text) or (background-clip: text)) {
+  .legendary-one-link {
+    color: #65d6b1;
+    background-image: none;
+  }
+}
